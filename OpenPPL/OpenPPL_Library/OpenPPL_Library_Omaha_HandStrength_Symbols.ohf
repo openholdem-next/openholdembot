@@ -341,7 +341,9 @@ OR (RankOfTopPairInHand > 0 AND TripsOnBoard)
 OR (HaveTrips AND BitCount(rankbitsplayer & rankbitscommon & ConstAllRanksWithoutAceLow)>=2)
 
 ##Omaha_NutFullHouseOrFourOfAKind##
-msgbox$NutFullHouseOrFourOfAKind_Unot_Uyet_Uimplemented_D
+// Not yet implemented.  Return 999 (conservative: "no full house").
+// The previous msgbox$ halted the autoplayer with a dialog box.
+WHEN Others RETURN 999 FORCE
 
 ##Omaha_HaveNutStraight##
 WHEN NOT Omaha_HaveStraight RETURN false FORCE
