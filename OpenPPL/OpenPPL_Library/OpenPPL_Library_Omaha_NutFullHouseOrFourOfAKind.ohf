@@ -66,3 +66,6 @@
 
 
 ##Omaha_NutFullHouseOrFourOfAKind##
+// Not yet implemented.  Return a conservative default (999 = "no full house")
+// instead of the empty body which returned 0 = "nut full house".
+WHEN Others RETURN 999 FORCE
